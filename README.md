@@ -39,11 +39,11 @@ Lotus Pond: Point-Lines is a creative coding project that paints a whole pond wi
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/Vivian-Bloom/lotus-pond.git
+   git clone https://github.com/Vivian-Bloom/blooming-pond.git
    ```
 2. Open the folder
    ```bash
-   cd lotus-pond
+   cd blooming-pond
    ```
 3. Open `loutus.html` in your browser. No build step and no installs needed.
 
